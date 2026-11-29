@@ -3,18 +3,18 @@
 <desc id="desc">Language bytes across accessible owned public and private repositories, excluding forks.</desc>
 <rect x="0.5" y="0.5" width="494" height="205" rx="6" fill="#151515" stroke="#c9d1d9"/>
 <g font-family="Arial, sans-serif"><text x="24" y="35" fill="#fff" font-size="18" font-weight="600">Most Used Languages</text>
-<rect x="24.000" y="55" width="248.251" height="9" fill="#f1e05a"/>
-<circle cx="29" cy="85" r="5" fill="#f1e05a"/><text x="40" y="89" fill="#b8b8b8" font-size="12">JavaScript 55.54%</text>
-<rect x="272.251" y="55" width="118.636" height="9" fill="#3572A5"/>
-<circle cx="261" cy="85" r="5" fill="#3572A5"/><text x="272" y="89" fill="#b8b8b8" font-size="12">TypeScript 26.54%</text>
-<rect x="390.887" y="55" width="27.197" height="9" fill="#563d7c"/>
+<rect x="24.000" y="55" width="248.081" height="9" fill="#f1e05a"/>
+<circle cx="29" cy="85" r="5" fill="#f1e05a"/><text x="40" y="89" fill="#b8b8b8" font-size="12">JavaScript 55.50%</text>
+<rect x="272.081" y="55" width="118.846" height="9" fill="#3572A5"/>
+<circle cx="261" cy="85" r="5" fill="#3572A5"/><text x="272" y="89" fill="#b8b8b8" font-size="12">TypeScript 26.59%</text>
+<rect x="390.926" y="55" width="27.169" height="9" fill="#563d7c"/>
 <circle cx="29" cy="109" r="5" fill="#563d7c"/><text x="40" y="113" fill="#b8b8b8" font-size="12">CSS 6.08%</text>
-<rect x="418.084" y="55" width="17.388" height="9" fill="#e34c26"/>
+<rect x="418.095" y="55" width="17.369" height="9" fill="#e34c26"/>
 <circle cx="261" cy="109" r="5" fill="#e34c26"/><text x="272" y="113" fill="#b8b8b8" font-size="12">Rust 3.89%</text>
-<rect x="435.472" y="55" width="16.800" height="9" fill="#b07219"/>
-<circle cx="29" cy="133" r="5" fill="#b07219"/><text x="40" y="137" fill="#b8b8b8" font-size="12">HTML 3.76%</text>
-<rect x="452.271" y="55" width="9.365" height="9" fill="#00ADD8"/>
-<circle cx="261" cy="133" r="5" fill="#00ADD8"/><text x="272" y="137" fill="#b8b8b8" font-size="12">PLpgSQL 2.09%</text>
-<rect x="461.636" y="55" width="9.364" height="9" fill="#8b949e"/>
+<rect x="435.465" y="55" width="16.782" height="9" fill="#b07219"/>
+<circle cx="29" cy="133" r="5" fill="#b07219"/><text x="40" y="137" fill="#b8b8b8" font-size="12">HTML 3.75%</text>
+<rect x="452.247" y="55" width="9.399" height="9" fill="#00ADD8"/>
+<circle cx="261" cy="133" r="5" fill="#00ADD8"/><text x="272" y="137" fill="#b8b8b8" font-size="12">PLpgSQL 2.10%</text>
+<rect x="461.646" y="55" width="9.354" height="9" fill="#8b949e"/>
 <circle cx="29" cy="157" r="5" fill="#8b949e"/><text x="40" y="161" fill="#b8b8b8" font-size="12">Other 2.09%</text>
-<text x="24" y="191" fill="#8b949e" font-size="10">Public + private · updated 2026-11-29 07:35 UTC</text></g></svg>
+<text x="24" y="191" fill="#8b949e" font-size="10">Public + private · updated 2026-11-29 20:37 UTC</text></g></svg>
